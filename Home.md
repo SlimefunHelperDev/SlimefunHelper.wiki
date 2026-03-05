@@ -1,1 +1,3 @@
-Welcome to the SlimefunHelper wiki!
+这里是SlimefunHelper的使用wiki
+
+它包括安装教程,部分功能说明,以及js接口文档,和部分原理性教程
